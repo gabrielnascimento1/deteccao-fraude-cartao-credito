@@ -1,6 +1,6 @@
 # Detecção de Anomalias em Transações de Cartão de Crédito
 
-Notebook desenvolvido no Google Colab para detectar fraudes em transações de cartão de crédito a partir da base pública hospedada pelo TensorFlow (`https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv`), lida diretamente via URL sem versionar o arquivo CSV no repositório.
+Notebook desenvolvido no Google Colab para detectar fraudes em transações de cartão de crédito a partir da base pública hospedada pelo TensorFlow (https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv), lida diretamente via URL sem versionar o arquivo CSV no repositório.
 
 ## O problema e por que o desbalanceamento muda a avaliação
 A base contém **284.807 transações** e **31 colunas** (`Time`, `Amount`, `Class` e as variáveis anonimizadas por PCA `V1` a `V28`). O desbalanceamento é extremo: cerca de **99,83%** das transações são normais (`0`) e apenas **0,17%** são fraudes (`1`).
